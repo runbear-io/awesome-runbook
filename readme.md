@@ -64,6 +64,7 @@ A curated list of awesome runbook documents, guidebooks, software, and resources
 
 - [SkeltonThatcher/run-book-template](https://github.com/SkeltonThatcher/run-book-template/) - A Runbook / Operations Manual template for modern software systems.
 - [DevOps runbook template](https://www.atlassian.com/software/confluence/templates/devops-runbook) - A Confluence runbook template for DevOps, proposed by Atlassian.
+- [Runbook template for on-call teams](https://codexum.ai/runbook-template/?utm_source=github&utm_medium=referral&utm_campaign=awesome-runbook-template) - A free Markdown runbook template with alerts and first actions, restart, scale and rollback procedures with checks, incident steps and change history.
 
 ## Contribute
 
